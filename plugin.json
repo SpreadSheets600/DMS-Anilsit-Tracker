@@ -1,0 +1,13 @@
+{
+    "id": "anilistTracker",
+    "name": "AniList Tracker",
+    "description": "AniList user stats with upcoming tracked anime and a manga follow queue for Dank Material Shell.",
+    "version": "0.1.0",
+    "author": "SpreadSheets600",
+    "icon": "movie_info",
+    "type": "widget",
+    "component": "./Widget.qml",
+    "settings": "./Settings.qml",
+    "capabilities": ["dankbar-widget"],
+    "permissions": ["settings_read", "settings_write"]
+}
